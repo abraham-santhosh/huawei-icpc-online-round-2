@@ -1,5 +1,7 @@
 # Huawei ICPC Online Round 2 — Version 4
 
+**Preliminary contest score: 877.588 points.** Version 4 passed all 25 preliminary test cases, improving on version 1's 843.617 points by 33.971 points (4.03%).
+
 [solution_v4.cpp](solution_v4.cpp) is a single-file C++17 solver for an agent-ordering optimization problem. It chooses the order in which to run up to 500 agents. Running an agent later makes it pay for a longer input context, while placing two agents next to each other can earn a quality gain or incur a risk penalty. The order must also respect precedence, position windows, and a token-cost budget.
 
 ## Build and run
